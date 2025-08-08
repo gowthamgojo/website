@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body{
+            background-color:grey;
+            color:white;
+            font-family:Arial,sans-serif;
+            margin:0;
+            padding:0;
+        }
+        .image-grid{
+            display:grid;
+            grid-template-columns:repeat(5,1fr);
+            gap:20px;
+            padding:40px;
+            justify-items: center;
+        }
+        .image-grid img{
+
+            width:180px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+            transition: transform 0.2s;
+
+        }
+
+        .image-grid img:hover{
+            transform:scale(1.05);
+        }
+
+        @media screen and (max-width:80px){
+            .image-grid{
+                grid-template-columns:repeat(2,fr);
+            }
+        }
+    </style>
+    <div class="image-grid">
+        <img src="-wallpaper-photo (1).jpg">
+        <img src="">
+
+    </div>
+</body>
+</html>
